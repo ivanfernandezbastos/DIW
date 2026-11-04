@@ -1,21 +1,38 @@
 /*A. SELECTORES BÁSICOS*/
 
 /*1. Selector de etiqueta: establece la fuente de toda la página mediante body.*/
-
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
 /* 2. Selector de etiqueta: asigna un color a todos los encabezados h2. */
-
+h2 {
+  color: blueviolet;
+}
 /* 3. Selector de clase: aplica un fondo azul claro a los elementos que tengan la clase ciclo. */
-
+.ciclo {
+  background-color: blue;
+}
 /* 4. Selector de ID: establece un fondo oscuro y texto blanco para la cabecera #cabecera. */
-
+#cabecera {
+  background-color: black;
+  color: white;
+}
 /* 5. Selector múltiple: aplica el mismo color a los elementos h1, h2 y h3. */
-
+h1,
+h2,
+h3 {
+  color: brown;
+}
 /*B. SELECTORES COMBINADORES*/
 
 /* 6. Selector descendiente: establece un color gris para todos los párrafos que estén dentro de #noticias.*/
-
+#noticias p {
+  color: grey;
+}
 /* 7. Selector hijo directo: aplica un margen a los elementos li que sean hijos directos de la lista del menú nav. */
-
+nav ul li {
+  margin: 5px;
+}
 /* 8. Selector de hermanos adyacentes: establece un margen superior para el primer article que aparezca inmediatamente después de un h2. */
 
 /* 9. Selector de hermanos generales: cambia el color de los párrafos que sean hermanos posteriores de un h3.*/
@@ -49,11 +66,21 @@
 /* E. PSEUDOELEMENTOS */
 
 /* 21. ::before: añade un símbolo decorativo antes del texto de cada título h2.*/
-
+h2::before {
+  content: url(https://pokedle-images.fra1.cdn.digitaloceanspaces.com/portraits/790/base/joyous.png?v=a561cb);
+}
 /* 22. ::after: añade un texto - Más información después de los títulos h3 de los ciclos.*/
 
 /* 23. ::first-letter: aumenta el tamaño de la primera letra de los párrafos de las noticias.*/
-
+#noticias p::first-letter {
+  font-size: larger;
+}
 /* 24. ::first-line: muestra en negrita la primera línea de los párrafos de la sección de noticias.*/
-
+#noticias p::first-line {
+  font-weight: bold;
+}
 /* 25. ::selection: establece un fondo azul y texto blanco cuando el usuario seleccione texto de la página.*/
+body::selection {
+  background-color: blue;
+  color: white;
+}
