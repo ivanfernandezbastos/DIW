@@ -1,0 +1,28 @@
+a {
+  color: green;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: black;
+  font-weight: bold;
+}
+
+li {
+  font-style: italic;
+}
+
+.titulo-impar {
+  color: black;
+  text-decoration: underline;
+}
+
+.titulo-par {
+  color: gray;
+  text-decoration: none;
+}

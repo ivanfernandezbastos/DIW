@@ -1,0 +1,37 @@
+/*.breadcrumb {
+  display: flex;
+  justify-content: space-between;
+  font-family: Arial;
+  padding: 0.5em;
+
+  a {
+    color: #0095eb;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  a:hover {
+    color: #006196;
+    text-decoration: underline;
+  }
+}*/
+
+.breadcrumb {
+  font-family: Arial;
+  padding: 0.5em;
+
+  a {
+    color: #0095eb;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  a:nth-child(2) {
+    margin-left: 1165px;
+  }
+
+  a:hover {
+    color: #006196;
+    text-decoration: underline;
+  }
+}
