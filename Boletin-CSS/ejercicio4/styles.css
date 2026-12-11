@@ -1,51 +1,65 @@
-.caja {
-  width: 15rem;
-  height: 7rem;
-  padding: 0.5rem;
-  border: 2px solid #1565c0;
-  background-color: #e3ecfb;
+/* Reset básico y propiedades globales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.caja-scroll {
-  overflow: scroll;
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #f5f5f5;
+  height: 100vh;          /* Ocupa el 100% de la altura de la pantalla */
+  overflow: hidden;       /* Evita el scroll en toda la interfaz */
 }
 
-.visible {
-  overflow: visible;
+/* Barra superior de 60px */
+.cabecera {
+  height: 60px;
+  background-color: #181818;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid #282828;
 }
 
-.hidden {
-  overflow: hidden;
+/* Zona central calculada con calc() y scroll independiente */
+.contenido {
+  height: calc(100vh - 60px - 90px); /* O también: calc(100vh - 150px) */
+  overflow-y: auto;                  /* Scroll vertical solo en esta zona */
+  padding: 20px;
 }
 
-.scroll {
-  overflow: scroll;
+.contenido h2 {
+  margin-bottom: 20px;
 }
 
-.auto {
-  overflow: auto;
+/* Contenedor Grid de listas */
+.listas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
 }
 
-.corto {
-  .scroll {
-    overflow: scroll;
-  }
-
-  .auto {
-    overflow: auto;
-  }
+/* Tarjetas de cada lista */
+.listas article {
+  background-color: #242424;
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 180px;
+  display: flex;
+  align-items: flex-end;  /* Alinea el texto abajo a la izquierda como en Spotify */
+  font-size: 17px;
 }
 
-.ejes {
-  overflow-y: hidden;
-  overflow-x: auto;
-  white-space: nowrap;
-}
-
-.truncado {
-  width: 25rem;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  overflow: hidden;
-  height: 1rem;
+/* Barra inferior de reproducción de 90px */
+.reproductor {
+  height: 90px;
+  background-color: #181818;
+  border-top: 1px solid #282828;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
 }
